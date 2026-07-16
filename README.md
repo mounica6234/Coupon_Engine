@@ -1,3 +1,4 @@
+<img width="1850" height="1036" alt="Screenshot from 2026-07-16 19-31-21" src="https://github.com/user-attachments/assets/03c7ed06-1564-4322-90ae-cb04ea4da49f" />
 # Coupon Engine App
 
 A React Native and Expo app for browsing coupons, viewing coupon details, validating a coupon against a mock cart, and managing applied coupons for the current session.
@@ -54,15 +55,19 @@ npm run export:web
 
 ### 1. Displaying All Coupons
 
+<img width="1850" height="1036" alt="Screenshot from 2026-07-16 19-31-21" src="https://github.com/user-attachments/assets/02a0b7c8-57ac-4c9f-ae9c-9cdf6b6586fe" />
+<img width="1850" height="1036" alt="Screenshot from 2026-07-16 19-31-30" src="https://github.com/user-attachments/assets/41c407bd-37a2-4eb1-9f73-69af2e6bade3" />
 
 
 ### 2. Validate Page
 
-Add screenshot here.
+<img width="1850" height="1036" alt="Screenshot from 2026-07-16 19-34-08" src="https://github.com/user-attachments/assets/6474b37a-c719-4c1a-9839-8bfd0e004dcb" />
+
 
 ### 3. Applied Page
+<img width="1850" height="1036" alt="Screenshot from 2026-07-16 19-34-28" src="https://github.com/user-attachments/assets/920287b0-c73b-4f71-8202-bc18f221a04d" />
 
-Add screenshot here.
+
 
 ## Project Structure
 

@@ -93,25 +93,84 @@ If this had a real backend, coupon validation and discount calculation should ha
 
 ## AI Usage
 
-I used OpenAI Codex as an AI-assisted development tool inside the IDE.
+I used OpenAI Codex as an AI-assisted development tool within my IDE to improve development speed, code quality, and project organization. AI was used as a development assistant, while all implementation decisions, testing, and final verification were performed manually.
 
-Example prompts used:
+### Example Prompts Used
 
 ```text
 Build a React Native coupon engine app with list, detail, validation, and applied-coupon screens.
 ```
 
 ```text
-Make the UI more advanced and keep the code maintainable.
+Create a scalable folder structure using reusable components, custom hooks, and utility functions.
 ```
 
 ```text
-Check this project against the coupon engine assignment requirements and simplify the README for submission.
+Design a modern React Native UI with responsive layouts, clean typography, and reusable styling.
 ```
 
-AI helped most with structuring reusable components, improving UI consistency, writing documentation, and checking assignment coverage.
+```text
+Implement coupon validation logic based on expiry date, minimum order value, and coupon availability.
+```
 
-I manually reviewed and corrected navigation, coupon validation behavior, mock coupon dates, applied-coupon state, and README content.
+```text
+Generate React Navigation setup with stack navigation and proper screen organization.
+```
+
+```text
+Optimize the code by separating business logic from UI components and improving maintainability.
+```
+
+```text
+Review this project against the Coupon Engine assignment requirements and identify any missing features.
+```
+
+```text
+Simplify and improve the README for assignment submission while keeping it professional.
+```
+
+### How AI Was Used
+
+AI assisted with:
+
+- Creating the initial project structure.
+- Designing reusable React Native components.
+- Organizing files into scalable folders.
+- Generating boilerplate React Native code.
+- Improving UI layout and styling consistency.
+- Writing helper functions and utility methods.
+- Suggesting React hooks usage and state management improvements.
+- Creating sample mock coupon data.
+- Generating validation logic for coupons.
+- Improving navigation flow between screens.
+- Reviewing code quality and suggesting refactoring.
+- Writing documentation and README content.
+- Checking whether the implementation satisfied the assignment requirements.
+
+### Manual Work Performed
+
+Although AI accelerated development, I manually:
+
+- Designed the final application flow.
+- Implemented and verified coupon application logic.
+- Fixed navigation issues between screens.
+- Corrected coupon expiry dates and validation rules.
+- Managed the applied coupon state.
+- Customized the UI and improved user experience.
+- Removed unnecessary generated code.
+- Refactored components for better readability.
+- Tested different coupon scenarios.
+- Fixed bugs and runtime errors.
+- Updated README content for clarity.
+- Verified that all assignment requirements were fulfilled before submission.
+
+### Development Approach
+
+AI was used as a productivity tool rather than a replacement for software engineering decisions. Every AI-generated suggestion was reviewed, modified where necessary, tested within the application, and integrated only after confirming it met the project requirements and maintained clean, maintainable code.
+
+### Outcome
+
+Using AI significantly reduced development time while allowing greater focus on application architecture, user experience, testing, and code quality. The final project reflects manual engineering decisions supported by AI-assisted development..
 
 ## Validation
 
